@@ -1,24 +1,53 @@
-Hello 👋, I'm
-# Youssef Sherbiney(YSherbo)
+## Selected work
 
-## Programming Languages
+<div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=python,cpp,cs,c)](https://skillicons.dev)
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=ysherbo&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F150549600%3Fu%3D5248d0262f874221a28beaffee0c00f9337d743c%26v%3D4" alt="ysherbo hero visual" />
+</p>
 
-## Game Development
+</div>
 
-[![My Skills](https://skillicons.dev/icons?i=unity)](https://skillicons.dev)
-## Backend Development
+## The idea behind the work
 
-[![My Skills](https://skillicons.dev/icons?i=js,nodejs,mongodb,express)](https://skillicons.dev)
+- 📍 Based in **Cairo, Egypt**
+- 🌐 [Website](https://ysherbo.github.io/)
+- 👥 **9** followers · **6** following
 
-## Frontend Development
+## Case studies
 
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,jquery,react)](https://skillicons.dev)
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=ysherbo&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F150549600%3Fu%3D5248d0262f874221a28beaffee0c00f9337d743c%26v%3D4" alt="ysherbo projects visual" />
+</p>
 
-## Ethical Hacking
-- **Intermediate, Training myself on Hack The Box**
+## Creative toolkit
 
-## Electronics
+<p><code>ysherbo@github:~$ toolbox --list</code></p>
 
-[![My Skills](https://skillicons.dev/icons?i=arduino,raspberrypi,opencv,python)](https://skillicons.dev)
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=ysherbo&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F150549600%3Fu%3D5248d0262f874221a28beaffee0c00f9337d743c%26v%3D4" alt="ysherbo stack visual" />
+</p>
+
+## Make something memorable
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=ysherbo&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F150549600%3Fu%3D5248d0262f874221a28beaffee0c00f9337d743c%26v%3D4" alt="ysherbo social visual" />
+</p>
+
+<a href="https://github.com/ysherbo">GitHub</a> · <a href="https://ysherbo.github.io/">Website</a>
+
+## Signals
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=ysherbo&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F150549600%3Fu%3D5248d0262f874221a28beaffee0c00f9337d743c%26v%3D4" alt="ysherbo stats visual" />
+</p>
+
+**repos:** 7 · **stars:** 8 · **contributions:** 24 · **followers:** 9
+
+## Activity
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=ysherbo&theme=zen" alt="ysherbo contribution activity" />
+</p>
+
+<p align="center"><sub>Youssef Sherbiney · <a href="https://www.gitskins.com/readme-generator?template=community-preview">Creative Portfolio Remix</a> template by <a href="https://www.gitskins.com/creators/YSherbo">@YSherbo</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=creative-portfolio">Creative Portfolio</a> by GitSkins · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
